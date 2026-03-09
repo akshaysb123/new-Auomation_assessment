@@ -1,0 +1,18 @@
+package programs;
+
+public class javacode {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		String a="My name is Akshay";
+		String b="";
+		String c=a.replaceAll("\\s+", "");
+		
+		
+		System.out.println("c");
+		
+		
+
+	}
+
+}

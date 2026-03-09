@@ -1,0 +1,16 @@
+package programs;
+
+public class reverseEachWordsInString {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		String sentence = "Java is fun";
+		for (String word : sentence.split(" ")) {
+		System.out.print(new StringBuilder(word).reverse());//reverse each text
+		
+		
+		}
+
+	}
+
+}

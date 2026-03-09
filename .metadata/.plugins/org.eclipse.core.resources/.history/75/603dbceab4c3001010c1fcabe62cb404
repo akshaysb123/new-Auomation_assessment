@@ -1,0 +1,32 @@
+
+import org.openqa.selenium.chrome.ChromeDriver;
+
+import java.util.List;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+//import io.github.
+
+
+
+public class book {
+	public static void main (String []args)
+	{
+		//System.setProperty("webdriver.chrome.driver", "C:\\Users\\AkshayBashetti\\Downloadschromedriver.exe");
+           //WebDriverManager.chromedriver().setup();
+        WebDriver driver = new ChromeDriver();
+
+		
+        driver.get("https://in.bookmyshow.com/explore/home/bengaluru");
+        List<WebElement> allLinks = driver.findElements(By.xpath("div[class=\"sc-lnhrs7-4 hQMAVG\"]"));
+         for ( WebElement a : allLinks)
+         {
+        	 a.getText();
+        	 System.out.println(a);
+         }
+        
+		
+	}
+
+}

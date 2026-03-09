@@ -1,0 +1,18 @@
+package programs;
+
+public class firstNonrepeatedCharacter {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		String input = "swiss";
+		for (char ch : input.toCharArray()) {
+
+		if (input.indexOf(ch) == input.lastIndexOf(ch)) {
+		System.out.print(ch);
+		//break;
+		}
+		}
+
+	}
+
+}

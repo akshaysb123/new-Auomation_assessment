@@ -1,0 +1,38 @@
+package programs;
+
+class parent{
+	
+	parent()
+	{
+		
+	}
+	static int x=100;
+	void show()
+	{
+		System.out.println("parent class implementation");
+	}
+}
+
+class child extends parent
+{
+	static int x=200;
+	  void show()
+	{
+
+		  
+		//super.show();
+		System.out.println("child class implementaion");
+		
+	}
+}
+	
+public class superkeyword {
+
+	 public static void main(String[] args) {
+		 parent c = new child();
+	       c.show();
+	       System.out.println(c.x);
+
+	}
+
+}

@@ -1,0 +1,31 @@
+package programs;
+
+public class Bobblesort {
+
+	public int[] sortArrayUsingBubbleSort(int[] arr) {
+		for(int i = 0; i<arr.length; i++) {
+			for(int j = i+1; j<arr.length; j++) {
+				int temp;
+				if(arr[i]>arr[j]) {
+					temp = arr[i];
+					arr[i] = arr[j];
+					arr[j] = temp;
+				}
+			}
+		}
+		return arr;
+	}
+
+	public static void main(String[] args) {
+		Bobblesort bs = new Bobblesort();
+		int[] arr = {10, 12, 45, 25};
+		int[] arr1 = bs.sortArrayUsingBubbleSort(arr);
+		for(int each:arr1) {
+			System.out.print(each+" ");
+		}
+		System.out.println();
+	}
+
+}
+
+
